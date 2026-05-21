@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        // File Layout — UNCOMMENTED AND ACTIVATED
+        "rootDir": "./src",
+        "outDir": "./dist",
+
+        // Environment Settings — Swapped to NodeNext for seamless execution of the dist binary
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "target": "es2022",
+        "types": ["node"],
+
+        // Other Outputs
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+
+        // Stricter Typechecking Options
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true,
+
+        // Recommended Options
+        "strict": true,
+        "jsx": "react-jsx",
+        "verbatimModuleSyntax": true,
+        "isolatedModules": true,
+        "noUncheckedSideEffectImports": true,
+        "moduleDetection": "force",
+        "skipLibCheck": true
+    },
+    "include": ["src/**/*"]
+}
